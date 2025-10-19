@@ -28,7 +28,7 @@ st.sidebar.title("Translator Settings")
 language_list = [
     "Spanish", "French", "German", "Chinese", "Japanese",
     "Korean", "Hindi", "Arabic", "Russian", "Portuguese",
-    "Italian", "Dutch", "Turkish", "Swedish", "Greek","English"
+    "Italian", "Dutch", "Turkish", "Swedish", "Greek","English","Marathi"
 ]
 target_language = st.sidebar.selectbox("Select Target Language", language_list)
 
